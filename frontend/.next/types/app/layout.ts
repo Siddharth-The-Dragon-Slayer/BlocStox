@@ -1,4 +1,4 @@
-// File: C:\Users\Khushi\OneDrive\Desktop\sme_block\frontend\src\app\layout.tsx
+// File: C:\Users\siddh\OneDrive\Desktop\React\Gen2.0\sme_block\frontend\src\app\layout.tsx
 import * as entry from '../../../src/app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
